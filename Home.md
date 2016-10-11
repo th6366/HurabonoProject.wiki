@@ -8,4 +8,7 @@ Notice https://github.com/th6366/HurabonoProject/wiki/%EA%B3%B5%EC%A7%80%EC%82%A
 
 개인일정 모음 https://github.com/th6366/HurabonoProject/wiki/%EA%B0%9C%EC%9D%B8-%EC%9D%BC%EC%A0%95-%EB%AA%A8%EC%9D%8C
 
+C언어 게시판
+https://github.com/th6366/HurabonoProject/wiki/C%EC%96%B8%EC%96%B4
+
 
