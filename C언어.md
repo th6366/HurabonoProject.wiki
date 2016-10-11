@@ -15,8 +15,9 @@ https://ko.wikipedia.org/wiki/Stdlib.h
 --------------------------------------------------------
 
 stdafx.h 헤더파일
-stdaft.h 
 
+
+stdafx.h 
 미리 컴파일된 헤더파일을 잘 모르시는 분 참고하세요.
 
 http://cafe.naver.com/gogoomas/99272
