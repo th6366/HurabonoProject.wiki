@@ -1,1 +1,9 @@
-Welcome to the HurabonoProject wiki!
+#팀 구성
+
+*조장 - 김태현
+
+*조원 - 리칸소성
+      - 박헌진
+      - 김민섭
+      - 변창빈
+      - 박윤정
