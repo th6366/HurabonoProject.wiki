@@ -1,1 +1,0 @@
-![Kahwi](http://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2015%2F1128%2Fr31181_1296x729_16%2D9.jpg&w=570)
