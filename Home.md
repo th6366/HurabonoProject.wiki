@@ -1,4 +1,4 @@
 Welcome to the HurabonoProject wiki!
 
 
-Notice - https://github.com/th6366/HurabonoProject/wiki/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD
+Notice  https://github.com/th6366/HurabonoProject/wiki/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD
