@@ -1,1 +1,1 @@
-[https://github.com/th6366/HurabonoProject/wiki/HurabonoProject](https://github.com/th6366/HurabonoProject/wiki/HurabonoProject)hisss
+[https://github.com/th6366/HurabonoProject/wiki/HurabonoProject](hisss)
