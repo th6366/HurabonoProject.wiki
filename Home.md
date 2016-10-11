@@ -1,4 +1,4 @@
-
+![](https://s3-ap-northeast-1.amazonaws.com/torchpad-production/wikis/2999/nlaEJhmZSJqPSkmLBWRG_GitHub.png)
 
 Welcome to the HurabonoProject wiki!
 
