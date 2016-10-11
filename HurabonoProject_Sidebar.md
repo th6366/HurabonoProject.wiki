@@ -1,1 +1,1 @@
-[https://github.com/th6366/HurabonoProject.wiki.git](https://github.com/th6366/HurabonoProject.wiki.git)
+[his](https://github.com/th6366/HurabonoProject/wiki/HurabonoProject)[https://github.com/th6366/HurabonoProject.wiki.git](https://github.com/th6366/HurabonoProject.wiki.git)
