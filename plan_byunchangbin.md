@@ -1,6 +1,6 @@
 #schedule
 
-![](C:\Users\swpc\Desktop)
+![](http://lms.sunmoon.ac.kr/ilos/st/main/pop_academic_timetable_form.acl)
 
 
 월~목 - 수업(대략 3~5시쯤에 끝나고 이후에 프로젝트 참여 가능)
